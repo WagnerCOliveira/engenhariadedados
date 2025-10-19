@@ -1,0 +1,25 @@
+# Kafka core
+kafka-python==2.0.2
+kafka==1.3.5
+
+# Manipulação de dados
+pandas==2.2.2
+
+# Utilitários extras
+requests==2.31.0
+
+# [opcional] Interface web (para próximos encontros)
+# streamlit==1.35.0
+
+# [opcional] Geração de dados fake (próximos encontros)
+# faker==25.2.0
+
+# [opcional] MongoDB (para Encontro 2)
+# pymongo==4.7.2
+
+# Postgresql
+SQLAlchemy==2.0.44
+psycopg2-binary==2.9.11
+
+# duckDB
+duckdb==1.4.1
